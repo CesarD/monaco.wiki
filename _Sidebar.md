@@ -17,4 +17,6 @@
     - [`Monaco.Template.Domain.Tests`](Solution-projects-structure#monacotemplatedomaintests)
     - [`Monaco.Template.Api`](Solution-projects-structure#monacotemplateapi)
     - [`Monaco.Template.Application`](Solution-projects-structure#monacotemplateapplication)
-    - [`Monaco.Template.Common.Api`](Solution-projects-structure#monacotemplatecommonapi)
+    - [`Monaco.Template.Application.Infrastructure`](Solution-projects-structure#monacotemplateapplicationinfrastructure)
+    - [`Monaco.Template.Application.Infrastructure.Migrations`](Solution-projects-structure#monacotemplateapplicationinfrastructuremigrations)
+    - [`Monaco.Template.Domain`](Solution-projects-structure#monacotemplatedomain)
