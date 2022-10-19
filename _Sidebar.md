@@ -9,7 +9,3 @@
     - [`Monaco.Template.Common.Application`](Solution-projects-structure#monacotemplatecommonapplication)
     - [`Monaco.Template.Common.BlobStorage`](Solution-projects-structure#monacotemplatecommonblobstorage)
     - [`Monaco.Template.Common.Api`](Solution-projects-structure#monacotemplatecommonapi)
-    - [`Monaco.Template.Common.Api`](Solution-projects-structure#monacotemplatecommonapi)
-    - [`Monaco.Template.Common.Api`](Solution-projects-structure#monacotemplatecommonapi)
-    - [`Monaco.Template.Common.Api`](Solution-projects-structure#monacotemplatecommonapi)
-    - [`Monaco.Template.Common.Api`](Solution-projects-structure#monacotemplatecommonapi)
