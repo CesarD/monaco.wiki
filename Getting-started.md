@@ -1,0 +1,2 @@
+The main idea behind Monaco is to have a template for quickly spin up a .NET solution based on One Beyond's architecture and best practices.
+Speeding up the creation of the solution skeleton and boilerplate allows us to save a lot of time when kicking off a new project or creating a new app or service on an existing one. At the same time, it helps us to stay consistent across different projects and reduce the ramp up for newcomers, because people will encounter the same familiar structure and practices even when going to completely different projects.
