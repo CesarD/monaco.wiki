@@ -56,15 +56,15 @@ This project contains attributes, middleware and extensions that are intended to
 
 This project contains extensions for simplifying Commands and Queries responses from MediatR for returning the correct results from the API project.
 
-- ResponseType: helper enum.
-- MediatorExtensions: extensions for MediatR's Mediator to return adequate responses to the API from the Commands and Queries.
+- `ResponseType`: helper enum.
+- `MediatorExtensions`: extensions for MediatR's Mediator to return adequate responses to the API from the Commands and Queries.
 
 
 ## `Monaco.Template.Common.ApiGateway`
 
 ![image](https://user-images.githubusercontent.com/3091332/196707005-931c6ddd-79b7-4f78-8b99-9103c96a6e0d.png)
 
-This project is an API Gateway implementation of YARP. The reverseProxy.json file will contain all the YARP configuration to not pollute the appsettings.json.
+This project is an API Gateway implementation of YARP. The `reverseProxy.json` file will contain all the YARP configuration to not pollute the `appsettings.json`.
 
 
 ## `Monaco.Template.Common.Application`
