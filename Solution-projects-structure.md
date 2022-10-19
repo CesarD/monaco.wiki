@@ -3,7 +3,7 @@
 Monaco's solution structure is composed as follows:
 
 
-![image](https://user-images.githubusercontent.com/3091332/196642858-44e9827b-3c98-49e0-b6dd-4f376e42b33e.png)
+![image](solution-structure.png)
 
 
 - `nuget.config`: The Nuget configuration for the current solution. More package sources can be configured in it.
@@ -34,7 +34,7 @@ Monaco's solution structure is composed as follows:
 
 ## `Monaco.Template.Common.Api`
 
-![image](https://user-images.githubusercontent.com/3091332/196646896-35a3eed5-dbd4-4cd8-a096-7ae1eb08a4f8.png)
+![image](common.api-structure.png)
 
 This project contains attributes, middleware and extensions that are intended to be used on the Api project.
 
@@ -52,7 +52,7 @@ This project contains attributes, middleware and extensions that are intended to
 
 ## `Monaco.Template.Common.Api.Application`
 
-![image](https://user-images.githubusercontent.com/3091332/196706975-9d497dd1-1ba6-4e10-8f4a-e6d1114d116d.png)
+![image](common.api.application-structure.png)
 
 This project contains extensions for simplifying Commands and Queries responses from MediatR for returning the correct results from the API project.
 
@@ -62,14 +62,14 @@ This project contains extensions for simplifying Commands and Queries responses 
 
 ## `Monaco.Template.Common.ApiGateway`
 
-![image](https://user-images.githubusercontent.com/3091332/196707005-931c6ddd-79b7-4f78-8b99-9103c96a6e0d.png)
+![image](common.apigateway-structure.png)
 
 This project is an API Gateway implementation of YARP. The `reverseProxy.json` file will contain all the YARP configuration to not pollute the `appsettings.json`.
 
 
 ## `Monaco.Template.Common.Application`
 
-![image](https://user-images.githubusercontent.com/3091332/196707045-2f93c5b3-e79a-4565-8cd3-eaac1c576e22.png)
+![image](common.application-structure.png)
 
 This project contains base and generic classes for the MediatR's Commands, Queries and Behaviors to use on the Application project, as well as other extensions to simplify other operations.
 
@@ -89,14 +89,14 @@ This project contains base and generic classes for the MediatR's Commands, Queri
 
 ## `Monaco.Template.Common.BlobStorage`
 
-![image](https://user-images.githubusercontent.com/3091332/196707316-4298d538-f367-491e-b86a-796f5d9b98ef.png)
+![image](common.blobstorage-structure.png)
 
 This project is a convenience library for dealing with file against Azure Blob Storage.
 
 
 ## `Monaco.Template.Common.Domain`
 
-![image](https://user-images.githubusercontent.com/3091332/196707803-ff307baf-be8a-46a0-97f9-f73c8846411a.png)
+![image](common.domain-structure.png)
 
 This project contains the base classes to declare entities, enumerations or domain events. It's meant to be used as a common library to be reused in multiple projects and will generate a Nuget by default.
 
@@ -108,7 +108,7 @@ This project contains the base classes to declare entities, enumerations or doma
 
 ## `Monaco.Template.Common.Infrastructure`
 
-![image](https://user-images.githubusercontent.com/3091332/196707822-18a93cae-9854-4f75-bb40-fcf4eb76ac18.png)
+![image](common.infrastructure-structure.png)
 
 This project contains base classes and extensions for implementing the Application's Infrastructure library.
 
@@ -133,7 +133,7 @@ This project is a placeholder for containing messaging classes in case Monaco is
 
 ## `Monaco.Template.Common.Serilog`
 
-![image](https://user-images.githubusercontent.com/3091332/196707874-a1827b7c-0223-4958-b265-507519b09265.png)
+![image](common.serilog-structure.png)
 
 This project contains additional converters, enrichers and extensions for Serilog.
 
@@ -145,7 +145,7 @@ This project contains additional converters, enrichers and extensions for Serilo
 
 ## `Monaco.Template.Common.Tests`
 
-![image](https://user-images.githubusercontent.com/3091332/196707899-ce4f62c4-4881-402f-9c78-41c4bd500e97.png)
+![image](common.tests-structure.png)
 
 This project will contain common dependencies for the test projects.
 
@@ -156,21 +156,21 @@ This project will contain common dependencies for the test projects.
 
 ## `Monaco.Template.Application.Tests`
 
-![image](https://user-images.githubusercontent.com/3091332/196707920-caeec132-6222-411b-ad1c-f9f213a96f45.png)
+![image](application.tests-structure.png)
 
 This project will contain all the unit tests for the Application's command handlers, their corresponding validators and also queries handlers.
 
 
 ## `Monaco.Template.Domain.Tests`
 
-![image](https://user-images.githubusercontent.com/3091332/196707959-2254c603-70ab-4a8e-8ded-690ca25f5de9.png)
+![image](domain.tests-structure.png)
 
 This project will contain all the unit tests for the Domain entities
 
 
 ## `Monaco.Template.Api`
 
-![image](https://user-images.githubusercontent.com/3091332/196707987-eed8dc29-186f-443d-b2a6-bcf7b6d53ea2.png)
+![image](api-structure.png)
 
 This project is the ASP.NET Core API of the solution and the startup project by default.
 
@@ -184,7 +184,7 @@ This project is the ASP.NET Core API of the solution and the startup project by 
 
 ## `Monaco.Template.Application`
 
-![image](https://user-images.githubusercontent.com/3091332/196708020-811cd2df-940e-46e6-bb44-3dd58fa1bbc0.png)
+![image](application-structure.png)
 
 This project is the Application library that is meant to contain all the application logic of the solution.
 It's should not have any reference to ASP.NET nor any other kind of dependency of the application used as part of the presentation layer of the solution.
@@ -200,7 +200,7 @@ Some features and services are already included by default as part of the sample
 
 ## `Monaco.Template.Application.Infrastructure`
 
-![image](https://user-images.githubusercontent.com/3091332/196708049-67572cd5-94ee-4303-baf5-1c32ff462359.png)
+![image](application.infrastructure-structure.png)
 
 This project will contain the infrastructure components of the Application (DbContext, EntityTypeConfigurations, seeds, etc).
 It's meant to be part of the Application layer but as a separate assembly for reducing compilation times.
@@ -212,7 +212,7 @@ It's meant to be part of the Application layer but as a separate assembly for re
 
 ## `Monaco.Template.Application.Infrastructure.Migrations`
 
-![image](https://user-images.githubusercontent.com/3091332/196708078-11cb983d-4a86-4ed1-b8a7-cdbf10023985.png)
+![image](application.infrastructure.migrations-structure.png)
 
 This project will contain the EF Core migrations corresponding for the changes applied to the model in the Domain.
 It's meant to be part of the Application layer but as a separate assembly for reducing compilation times.
@@ -220,7 +220,7 @@ It's meant to be part of the Application layer but as a separate assembly for re
 
 ## `Monaco.Template.Domain`
 
-![image](https://user-images.githubusercontent.com/3091332/196708098-7e63f028-7f66-4cee-9ecb-a9ff9204238d.png)
+![image](domain-structure.png)
 
 This project will contain the domain entities that will be used for the business logic and mapped against the DB.
 Monaco encourages the use of a rich domain model in order to better encapsulate its logic and keep the Application logic at a minimum.
