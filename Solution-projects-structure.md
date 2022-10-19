@@ -100,10 +100,10 @@ This project is a convenience library for dealing with file against Azure Blob S
 
 This project contains the base classes to declare entities, enumerations or domain events. It's meant to be used as a common library to be reused in multiple projects and will generate a Nuget by default.
 
-	• Entity: it's the base class for all the entities to inherit from. It provides the basic functionality to include Domain Events and overrides to allow to compare entities instances between them correctly.
-	• Enumeration: a subtype of entity that allows to implement enumeration classes to identify multiple different values from an entity (aka: smart enums)
-	• Page: a generic class that represents a page of elements with pagination metadata.
-	• DomainEvent: a base class to implement domain events that can be consumed for collateral effects.
+- `Entity`: it's the base class for all the entities to inherit from. It provides the basic functionality to include Domain Events and overrides to allow to compare entities instances between them correctly.
+- `Enumeration`: a subtype of entity that allows to implement enumeration classes to identify multiple different values from an entity (aka: smart enums)
+- `Page`: a generic class that represents a page of elements with pagination metadata.
+- `DomainEvent`: a base class to implement domain events that can be consumed for collateral effects.
 
 
 ## `Monaco.Template.Common.Infrastructure`
@@ -112,18 +112,18 @@ This project contains the base classes to declare entities, enumerations or doma
 
 This project contains base classes and extensions for implementing the Application's Infrastructure library.
 
-	• AuditEntry: class to track changes to the entities entries on EF Core.
-	• AuditLog: helper class for simplifying the enriching of Serilog's Log with the auditing information.
-	• IUnitOfWork: Interface for the unit of work.
-	• FilterExtensions: extensions for applying generic filtering to LINQ queries.
-	• MediatorExtension: extensions for simplifying the dispatching of event domains via MediatR.
-	• OperationsExtensions: extensions for simplifying generic retrieval and of entities and their existence on the DB.
-	• PagingExtensions: extensions for simplifying the handling and conversion of results to paged result sets.
-	• SelectMapExtensions: extensions for simplifying the filtering and mapping of LINQ queries.
-	• SortingExtensions: extensions for applying generic sorting to LINQ queries.
-	• BaseDbContext: base DbContext to inherit from that will include several features like automatic discovery of EntityTypeConfigurations, dispatch of domain events, auditing, etc.
-	• EntityTypeBuilderExtensions: extensions for simplifying configuration of entities with EntityTypeBuilder.
-	• EntityTypeConfigurationBase: base class for inheriting in EntityTypeConfigurations meant for entities that require seed. It will prevent reading the seed if it's not in Development environment and with the debugger attached.
+- `AuditEntry`: class to track changes to the entities entries on EF Core.
+- `AuditLog`: helper class for simplifying the enriching of Serilog's Log with the auditing information.
+- `IUnitOfWork`: Interface for the unit of work.
+- `FilterExtensions`: extensions for applying generic filtering to LINQ queries.
+- `MediatorExtension`: extensions for simplifying the dispatching of event domains via MediatR.
+- `OperationsExtensions`: extensions for simplifying generic retrieval and of entities and their existence on the DB.
+- `PagingExtensions`: extensions for simplifying the handling and conversion of results to paged result sets.
+- `SelectMapExtensions`: extensions for simplifying the filtering and mapping of LINQ queries.
+- `SortingExtensions`: extensions for applying generic sorting to LINQ queries.
+- `BaseDbContext`: base `DbContext` to inherit from that will include several features like automatic discovery of `EntityTypeConfigurations`, dispatch of domain events, auditing, etc.
+- `EntityTypeBuilderExtensions`: extensions for simplifying configuration of entities with EntityTypeBuilder.
+- `EntityTypeConfigurationBase`: base class for inheriting in EntityTypeConfigurations meant for entities that require seed. It will prevent reading the seed if it's not in Development environment and with the debugger attached.
 
 
 ## `Monaco.Template.Common.Messaging.Messages`
@@ -137,10 +137,10 @@ This project is a placeholder for containing messaging classes in case Monaco is
 
 This project contains additional converters, enrichers and extensions for Serilog.
 
-	• AuditEventTelemetryConverter: Serilog converter for creating events for DB transactions auditing.
-	• OperationTelemetryConverter: Serilog converter for improved tracking of operations along with userId and userName.
-	• OperationIdEnricher: Serilog enricher for including operationId and parentId properties in the log event.
-	• SerilogExtensions: extensions for simplify enricher registration.
+- `AuditEventTelemetryConverter`: Serilog converter for creating events for DB transactions auditing.
+- `OperationTelemetryConverter`: Serilog converter for improved tracking of operations along with userId and userName.
+- `OperationIdEnricher`: Serilog enricher for including operationId and parentId properties in the log event.
+- `SerilogExtensions`: extensions for simplify enricher registration.
 
 
 ## `Monaco.Template.Common.Tests`
@@ -149,9 +149,9 @@ This project contains additional converters, enrichers and extensions for Serilo
 
 This project will contain common dependencies for the test projects.
 
-	• Factories/Entities: this directory is meant to contain factories and extensions for registering AutoFixture's fixtures for the different domain entities that might required to be tested.
-	• AnonymousDataAttribute: attribute derived from AutoDataAttribute for injecting data on xUnit's Theories with registered fixtures.
-	• FixtureExtensions: extensions for configuring AutoFixture.
+- `Factories/Entities`: this directory is meant to contain factories and extensions for registering AutoFixture's fixtures for the different domain entities that might required to be tested.
+- `AnonymousDataAttribute`: attribute derived from AutoDataAttribute for injecting data on xUnit's Theories with registered fixtures.
+- `FixtureExtensions`: extensions for configuring AutoFixture.
 
 
 ## `Monaco.Template.Application.Tests`
@@ -174,12 +174,12 @@ This project will contain all the unit tests for the Domain entities
 
 This project is the ASP.NET Core API of the solution and the startup project by default.
 
-	• Auth/Scopes: listing of all the scopes available for the API for the scope-based authorization. Available only when Authentication/Authorization is enabled.
-	• Controllers: this directory is meant to contain all the controllers of the REST API. There will be a few controllers as part of the initial samples.
-	• DTOs: this directory will contain the DTOs required as the endpoints interfaces (mainly only the ones required as inputs).
-	• DTOs/Extensions: this directory will contain the DTOs extensions for performing mappings between the API's DTOs and the Commands/Queries from the Application.
-	• appsettings.json/appsettings.Development.json: the configuration files.
-	• Program: the main program file and startup configuration.
+- `Auth/Scopes`: listing of all the scopes available for the API for the scope-based authorization. Available only when Authentication/Authorization is enabled.
+- `Controllers`: this directory is meant to contain all the controllers of the REST API. There will be a few controllers as part of the initial samples.
+- `DTOs`: this directory will contain the DTOs required as the endpoints interfaces (mainly only the ones required as inputs).
+- `DTOs/Extensions`: this directory will contain the DTOs extensions for performing mappings between the API's DTOs and the Commands/Queries from the Application.
+- `appsettings.json`/`appsettings.Development.json`: the configuration files.
+- `Program`: the main program file and startup configuration.
 
 
 ## `Monaco.Template.Application`
@@ -190,12 +190,12 @@ This project is the Application library that is meant to contain all the applica
 It's should not have any reference to ASP.NET nor any other kind of dependency of the application used as part of the presentation layer of the solution.
 Some features and services are already included by default as part of the sample use cases implemented. They can be removed/replaced/reused as needed.
 
-	• ApplicationOptions: class for mapping configuration options for the Application.
-	• ServiceCollectionExtensions: extensions for configuring Application's dependency injection.
-	• DTOs: this directory will contain all the DTOs used for inputs/outputs of the Application's commands/queries.
-	• DTOs/Extensions: this directory will contain all the extensions for mapping DTOs, Commands, Queries and Entities between each other.
-	• Features: this directory will contain all the different Application's features, grouped by entity, and then grouped by the type of action: Command or Query. Commands will also include the Validators directory where the corresponding commands' validators will be placed. Commands and Queries folders will include both the commands or queries and also their corresponding handlers.
-	• Services: this directory will contain any service meant for cross-feature concerns.
+- `ApplicationOptions`: class for mapping configuration options for the Application.
+- `ServiceCollectionExtensions`: extensions for configuring Application's dependency injection.
+- `DTOs`: this directory will contain all the DTOs used for inputs/outputs of the Application's commands/queries.
+- `DTOs/Extensions`: this directory will contain all the extensions for mapping DTOs, Commands, Queries and Entities between each other.
+- `Features`: this directory will contain all the different Application's features, grouped by entity, and then grouped by the type of action: Command or Query. Commands will also include the Validators directory where the corresponding commands' validators will be placed. Commands and Queries folders will include both the commands or queries and also their corresponding handlers.
+- `Services`: this directory will contain any service meant for cross-feature concerns.
 
 
 ## `Monaco.Template.Application.Infrastructure`
@@ -205,9 +205,9 @@ Some features and services are already included by default as part of the sample
 This project will contain the infrastructure components of the Application (DbContext, EntityTypeConfigurations, seeds, etc).
 It's meant to be part of the Application layer but as a separate assembly for reducing compilation times.
 
-	• AppDbContext: the implementation of the BaseDbContext for this Application.
-	• EntityConfigurations: this directory will contain the EntityTypeConfigurations for each of the entities from the Domain.
-	• EntityConfigurations/Seeds: this directory will contain the seeds for the entities that needs to be seeded.
+- `AppDbContext`: the implementation of the BaseDbContext for this Application.
+- `EntityConfigurations`: this directory will contain the EntityTypeConfigurations for each of the entities from the Domain.
+- `EntityConfigurations/Seeds`: this directory will contain the seeds for the entities that needs to be seeded.
 
 
 ## `Monaco.Template.Application.Infrastructure.Migrations`
