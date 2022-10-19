@@ -56,8 +56,8 @@ This project contains attributes, middleware and extensions that are intended to
 
 This project contains extensions for simplifying Commands and Queries responses from MediatR for returning the correct results from the API project.
 
-	• ResponseType: helper enum.
-	• MediatorExtensions: extensions for MediatR's Mediator to return adequate responses to the API from the Commands and Queries.
+- ResponseType: helper enum.
+- MediatorExtensions: extensions for MediatR's Mediator to return adequate responses to the API from the Commands and Queries.
 
 
 ## `Monaco.Template.Common.ApiGateway`
