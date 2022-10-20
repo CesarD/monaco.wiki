@@ -21,7 +21,7 @@ _IMPORTANT: whenever a command is inheriting from `CommandBase`/`CommandBase<T>`
 
 ## Validation results
 
-All `CommandBase`-derived commands will return an ICommandResult interface, which includes the property ValidationResult ValidationResult { get; set; }  that contains whether the validation process resulted valid or not, and all the fields failed to validate, along with their respective validation errors. This data will be populated automatically by Monaco's built-in pipeline behaviors that form part of this validation mechanism.
+All `CommandBase`-derived commands will return an `ICommandResult` interface, which includes the property `ValidationResult ValidationResult { get; set; }`  that contains whether the validation process resulted valid or not, and all the fields failed to validate, along with their respective validation errors. This data will be populated automatically by Monaco's built-in pipeline behaviors that form part of this validation mechanism.
 
 
 ## Types of validations
