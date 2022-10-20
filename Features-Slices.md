@@ -7,13 +7,13 @@ Commands, on the other side, are a bit more complex in the way that prior to mod
 
 For Queries, we can then have them implemented like the following image:
 
-
+![Mediatr Query](images/mediatr-query.png)
 
 A Request is triggered, a RequestHandler takes care of actually executing the code related and then the result of handler is a Response.
 
 For Commands, we can have them implemented like the following image:
 
-
+![Mediatr Command](images/mediatr-command.png)
 
 Similar to the Queries, for a Command a Request is triggered, but since MediatR offers the possibility to control the pipeline execution flow by including a `PipelineBehavior` before the `RequestHandler`, we use this to include some flow control logic to perform validations and checks prior to the `RequestHandler` execution so we don't have to repeat the same code in every single command handler. Then we can of course proceed with the execution of the `RequestHandler` or just return a Response directly.
 
