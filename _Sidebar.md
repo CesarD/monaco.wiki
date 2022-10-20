@@ -27,3 +27,4 @@
 - [Validations](Validations)
   - [Validation results](Validations#validation-results)
   - [Types of validations](Validations#types-of-validations)
+- [Application configuration](Application-configuration)
