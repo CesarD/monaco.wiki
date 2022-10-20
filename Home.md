@@ -28,3 +28,6 @@
   - [Commands and Queries classes](Features-Slices#commands-and-queries-classes)
     - [Queries](Features-Slices#queries)
     - [Commands](Features-Slices#commands)
+- [Validations](Validations)
+  - [Validation results](Validations#validation-results)
+  - [Types of validations](Validations#types-of-validations)
