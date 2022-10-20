@@ -28,3 +28,4 @@
   - [Validation results](Validations#validation-results)
   - [Types of validations](Validations#types-of-validations)
 - [Application configuration](Application-configuration)
+- [Template options](Template-options)
