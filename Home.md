@@ -1,4 +1,4 @@
-![Banner Monaco](images/nombre.png)
+![Banner Monaco](images/monaco-transp.png)
 
 # Documentation
 
