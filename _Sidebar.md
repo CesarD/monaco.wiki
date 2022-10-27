@@ -1,3 +1,4 @@
+- [Index](Home)
 - [Getting started](Getting-started)
 - [Architecture overview](Architecture-overview)
 - [Solution/Projects structure](Solution-projects-structure)
